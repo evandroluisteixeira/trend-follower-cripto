@@ -1,0 +1,7 @@
+trades_log.json
+bot_log.txt
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+config.json
